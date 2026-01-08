@@ -1,0 +1,22 @@
+{
+  "name": "MMM-LiveCamera",
+  "version": "1.0.0",
+  "description": "MagicMirror module for a DIY Photobooth with Google Drive upload",
+  "main": "MMM-LiveCamera.js",
+  "scripts": {
+    "authorize": "node authorize.js"
+  },
+  "keywords": [
+    "magicmirror",
+    "module",
+    "photobooth",
+    "google-drive"
+  ],
+  "author": "Michał Grecer",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^126.0.0",
+    "google-auth-library": "^9.0.0",
+    "@google-cloud/local-auth": "^3.0.0"
+  }
+}

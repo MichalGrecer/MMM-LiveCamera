@@ -1,0 +1,14 @@
+# Dane wrażliwe i tokeny
+credentials.json
+google-credentials.json
+token.json
+FBID.png
+# Folder ze zdjęciami
+photos/*.jpg
+photos/*.png
+
+# Zależności node
+node_modules/
+
+# Pliki systemowe
+.DS_Store
