@@ -1,6 +1,6 @@
 # MMM-LiveCamera
 
-`MMM-LiveCamera` is a professional Photobooth module for MagicMirror². It captures high-resolution photos, applies custom branding templates (borders and logos), and provides a workflow for physical printing and automatic Google Drive uploads.
+`MMM-LiveCamera` is a  Photobooth module for MagicMirror². It captures high-resolution photos, applies custom branding templates (borders and logos), and provides a workflow for physical printing and automatic Google Drive uploads.
 
 ## Features
 
