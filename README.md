@@ -108,7 +108,7 @@ Add the module to your `config.js` file. Note that your MagicMirror resolution i
 
 ## Usage
 
-1. Triggering: Send a notification START_PHOTO to the module (e.g., via a gesture sensor or button).
+1. Triggering: Send a notification START_PHOTO to the module (e.g., via a gesture sensor or [button](https://github.com/MichalGrecer/MMM-ButtonListener).
 2. Countdown: The screen will display a countdown and then "Uśmiech!".
 3. Confirmation: After the photo is processed, a message appears asking if you want to print. Send START_PHOTO again to confirm.
 4. Finalizing: The module will upload the photo to Drive and reset to IDLE.
